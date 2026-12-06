@@ -1,6 +1,6 @@
 # Hi, I'm Rizwan 👋
 
-**AI/ML Engineer and Trainer** working on medical image analysis and computer vision. My research focuses on deep learning for clinical imaging — multimodal fusion, explainable models, and reliable evaluation.
+**AI Engineer** working on medical image analysis and computer vision. My research focuses on deep learning for clinical imaging — multimodal fusion, explainable models, and reliable evaluation.
 
 ## About
 
@@ -25,4 +25,4 @@ Python · PyTorch · TensorFlow · Keras · OpenCV · scikit-learn · YOLO · Hu
 
 ## Get in touch
 
-- 💼 AI/ML Engineer and Trainer, Pakistan — teaching machine learning, deep learning and computer vision since 2024
+- 💼 AI Engineer, Pakistan
