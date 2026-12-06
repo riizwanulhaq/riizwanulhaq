@@ -1,15 +1,8 @@
-# Hi, I'm Rizwan Ul Haq 👋
+# Hi, I'm Rizwan 👋
 
 **AI/ML Engineer and Trainer** working on medical image analysis and computer vision. My research focuses on deep learning for clinical imaging — multimodal fusion, explainable models, and reliable evaluation.
 
-## Research
-
-Published co-author in peer-reviewed journals:
-
-- **Gastric cancer classification and segmentation** with hybrid cascaded deep learning and vision transformers — *Information Sciences* (Q1, 2024)
-- **Multimodal fusion diagnosis of Alzheimer's disease** with a lightweight CNN-LSTM on MRI — *Biomedical Signal Processing and Control* (2025)
-- **Explainable lightweight deep learning for brain tumor classification** (hybrid CNN-Transformer) — *Brain Informatics* (Q1, accepted)
-- **PM-AtlasFormer**: pathology-aware atlas-guided multimodal learning from PET-MRI — *Medical Image Analysis* (submitted)
+## About
 
 My final-year thesis, **ProFace**, is a facial recognition attendance system with liveness detection, emotion recognition and unknown-person alerting. I am now preparing for research-based graduate study in computer science.
 
@@ -32,5 +25,4 @@ Python · PyTorch · TensorFlow · Keras · OpenCV · scikit-learn · YOLO · Hu
 
 ## Get in touch
 
-- 📧 rizwi.sai@gmail.com
 - 💼 AI/ML Engineer and Trainer, Pakistan — teaching machine learning, deep learning and computer vision since 2024
