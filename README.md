@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rizwan-ul-haq-31588a319/">
+  <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/riizwanulhaq">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://scholar.google.com/citations?user=U3Mjv2gAAAAJ">
+  <a href="https://scholar.google.com/">
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
 </p>
